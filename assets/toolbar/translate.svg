@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" 
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="1024" height="1024" viewBox="0 0 1024 1024"
+     xmlns="http://www.w3.org/2000/svg" version="1.1">
+<desc>toolbar.blend, (Blender 3.6.23)</desc>
+<polygon stroke="black" stroke-width="1" fill="rgb(210, 210, 210)" fill-opacity="1" points="830.748,645.888 1024.000,512.000 830.748,378.112 " />
+<polygon stroke="black" stroke-width="1" fill="rgb(210, 210, 210)" fill-opacity="1" points="787.895,478.934 657.952,478.934 657.952,545.066 787.895,545.066 " />
+<polygon stroke="black" stroke-width="1" fill="rgb(210, 210, 210)" fill-opacity="1" points="378.112,830.748 512.000,1024.000 645.887,830.748 " />
+<polygon stroke="black" stroke-width="1" fill="rgb(210, 210, 210)" fill-opacity="1" points="545.066,787.894 545.066,657.952 478.934,657.952 478.934,787.894 " />
+<polygon stroke="black" stroke-width="1" fill="rgb(210, 210, 210)" fill-opacity="1" points="193.252,378.112 0.000,512.000 193.252,645.888 " />
+<polygon stroke="black" stroke-width="1" fill="rgb(210, 210, 210)" fill-opacity="1" points="236.106,545.066 366.048,545.066 366.048,478.934 236.106,478.934 " />
+<polygon stroke="black" stroke-width="1" fill="rgb(210, 210, 210)" fill-opacity="1" points="645.888,193.252 512.000,0.000 378.112,193.252 " />
+<polygon stroke="black" stroke-width="1" fill="rgb(210, 210, 210)" fill-opacity="1" points="478.934,236.106 478.934,366.048 545.066,366.048 545.066,236.106 " />
+
+</svg>
